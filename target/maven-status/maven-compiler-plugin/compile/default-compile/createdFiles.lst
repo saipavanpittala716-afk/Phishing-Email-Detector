@@ -1,0 +1,4 @@
+com\phishingdetector\AnalysisController.class
+com\phishingdetector\PhishingDetectionService.class
+phishingdetector\PhishingEmailDetectorApplication.class
+phishingdetector\HomeController.class
